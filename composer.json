@@ -38,7 +38,7 @@
         "monolog/monolog": "^3.13.0",
         "php-di/php-di": "^7.1.1",
         "slim/psr7": "^1.8.1",
-        "slim/slim": "^4.15"
+        "slim/slim": "^4.16"
     },
     "require-dev": {
         "jangregor/phpstan-prophecy": "^1.0.2",
